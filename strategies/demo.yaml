@@ -1,0 +1,12 @@
+name: demo_ma_rsi
+entry:
+  - field: close
+    op: ">"
+    value: 0
+  - field: rsi14
+    op: "<"
+    value: 35
+exit:
+  - field: rsi14
+    op: ">"
+    value: 70

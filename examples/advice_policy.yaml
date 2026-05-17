@@ -1,0 +1,12 @@
+weights:
+  macd_golden_cross: 2
+  rsi_oversold: 1
+  rsi_overbought: -2
+  above_ma20: 1
+thresholds:
+  buy: 2
+  sell: -2
+news_keywords:
+  减持: -2
+  回购: 1
+  增持: 1

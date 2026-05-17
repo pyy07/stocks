@@ -1,0 +1,36 @@
+# 数据目录
+data_dir: ~/.stocks
+
+# DuckDB 路径（相对 data_dir 或绝对路径）
+duckdb_path: stocks.duckdb
+
+# 数据源优先级
+providers:
+  - mootdx
+  - akshare
+
+# mootdx 通达信路径（空则自动探测常见路径）
+tdx_dir: ""
+
+# 监控轮询间隔（秒）
+monitor_interval: 3
+
+# 基本面刷新间隔（秒）
+fundamental_interval: 3600
+
+# 新闻关键词（触发建议重算）
+news_keywords:
+  - 业绩预告
+  - 减持
+  - 增持
+  - 回购
+
+# 回测默认参数
+backtest:
+  commission: 0.00025
+  stamp_tax: 0.001
+  slippage: 0.001
+
+# API / Web（同一端口）
+api_host: "127.0.0.1"
+api_port: 8000

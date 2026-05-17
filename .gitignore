@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+*.egg-info/
+.pytest_cache/
+node_modules/
+web/dist/
+.DS_Store
+*.duckdb
+*.duckdb.wal
